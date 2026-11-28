@@ -1,0 +1,14 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "config.ini": {
+      "sha256": "a5de80d788fadd5e2058312652e7a201936599a5184e9edbe74e737570f7a2c8",
+      "size": 20
+    },
+    "docs/usage.txt": {
+      "sha256": "acd655abb071c98d59c1e9d32fb7b66bde289cf49284b7cedc15003367808551",
+      "size": 39
+    }
+  },
+  "version": 1
+}

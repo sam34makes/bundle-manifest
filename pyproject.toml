@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bundle-manifest"
+version = "0.1.0"
+description = "Inventory and verify files in release bundles using SHA-256."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/sam34makes/bundle-manifest"
+Issues = "https://github.com/sam34makes/bundle-manifest/issues"
+
+[project.scripts]
+bundle-manifest = "bundle_manifest:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+strict = true
+python_version = "3.10"
+files = ["src/bundle_manifest"]
