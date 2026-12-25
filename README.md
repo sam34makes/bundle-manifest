@@ -43,6 +43,20 @@ The verifier reports sorted lists of `missing`, `extra`, and `changed`
 paths. Exit codes are **0** for a match, **1** for differences, and **2** for
 an input or usage error.
 
+## Other tools
+
+- [sha256sum](https://man7.org/linux/man-pages/man1/sha256sum.1.html) checks
+  the files named in a checksum list with `-c`. A file that was added to the
+  directory but is not in the list does not make the check fail.
+- [hashdeep](https://github.com/jessek/hashdeep) has an audit mode that fails on
+  new and missing files, and supports several hash algorithms.
+- [bagit-python](https://github.com/LibraryOfCongress/bagit-python) also reports
+  changed, missing, and unexpected files. It works on BagIt packages, which keep
+  their files in a [`data` directory](https://www.rfc-editor.org/rfc/rfc8493.html).
+
+This tool checks a plain directory as it is, keeps the manifest as one JSON file
+outside it, and can report the differences as JSON for a CI job.
+
 ## Contribute
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). MIT licensed.
